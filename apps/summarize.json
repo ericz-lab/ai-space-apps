@@ -1,0 +1,44 @@
+{
+  "name": "summarize",
+  "publisher": "ericz-lab",
+  "title": {
+    "en": "Summarize",
+    "zh": "链接总结"
+  },
+  "description": {
+    "en": "Paste a link or drop a file and get a summary beside the full text, for web pages, videos, podcasts and documents. Content is extracted with the open-source tool and skill summarize by steipete (github.com/steipete/summarize, MIT).",
+    "zh": "粘贴一个链接或拖入一个文件，在全文旁边得到一份总结，适用于网页、视频、播客和文档。内容提取使用开源工具和 skill summarize（作者 steipete，github.com/steipete/summarize，MIT）。"
+  },
+  "icon": "icons/summarize.svg",
+  "repo": "https://github.com/ericz-lab/summarize",
+  "license": "MIT",
+  "needs": [
+    "model"
+  ],
+  "online": [
+    {
+      "en": "Reading links needs a connection, and Node 24 or newer on the machine",
+      "zh": "读取链接需要联网，机器上需要 Node 24 或更新版本"
+    },
+    {
+      "en": "Summaries and the conversation need a model",
+      "zh": "总结和对话需要模型"
+    },
+    {
+      "en": "Media without captions needs the Space's speech service",
+      "zh": "没有字幕的音视频需要 Space 的语音服务"
+    }
+  ],
+  "latest": {
+    "version": "0.1.5",
+    "tag": "v0.1.5",
+    "package": {
+      "url": "https://github.com/ericz-lab/summarize/releases/download/v0.1.5/summarize-0.1.5.spaceapp",
+      "sha256": "54477bb52cb3375a969c7c1d33b5e06e737c26f7c89a982c2c77020164f8b17f"
+    },
+    "requires": {
+      "spaceApi": 1,
+      "bun": "1.3.0"
+    }
+  }
+}
