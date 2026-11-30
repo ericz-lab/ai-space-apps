@@ -479,7 +479,7 @@
         "version": "0.1.5",
         "tag": "v0.1.5",
         "package": {
-          "url": "https://github.com/ericz-lab/summarize/releases/download/v0.1.5/summarize-0.1.5.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/summarize/0.1.5/summarize-0.1.5.spaceapp",
           "sha256": "54477bb52cb3375a969c7c1d33b5e06e737c26f7c89a982c2c77020164f8b17f"
         },
         "requires": {
