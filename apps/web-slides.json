@@ -33,7 +33,7 @@
     "version": "0.1.10",
     "tag": "v0.1.10",
     "package": {
-      "url": "https://github.com/ericz-lab/web-slides/releases/download/v0.1.10/web-slides-0.1.10.spaceapp",
+      "url": "https://bucket.ai-space.me/store/packages/web-slides/0.1.10/web-slides-0.1.10.spaceapp",
       "sha256": "b5d855c0c3d6dd017a72e9faf29c5af0cebf8f0a8e56287179e1e6fae829afed"
     },
     "requires": {
