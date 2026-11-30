@@ -285,7 +285,7 @@
         "version": "0.1.8",
         "tag": "v0.1.8",
         "package": {
-          "url": "https://github.com/ericz-lab/editable-ppt/releases/download/v0.1.8/editable-ppt-0.1.8.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/editable-ppt/0.1.8/editable-ppt-0.1.8.spaceapp",
           "sha256": "560ede5d7b690b3b96e3ec75028041ed1e1bbf10a0bd904bac4b300b10965eac"
         },
         "requires": {
@@ -321,7 +321,7 @@
         "version": "0.1.4",
         "tag": "v0.1.4",
         "package": {
-          "url": "https://github.com/ericz-lab/gongwen/releases/download/v0.1.4/gongwen-0.1.4.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/gongwen/0.1.4/gongwen-0.1.4.spaceapp",
           "sha256": "ed65bc30c42d6ac8e7b20f2cb43cedb0766461fb473fc21812a3cf349a34b683"
         },
         "requires": {
@@ -357,7 +357,7 @@
         "version": "0.1.6",
         "tag": "v0.1.6",
         "package": {
-          "url": "https://github.com/ericz-lab/humanize/releases/download/v0.1.6/humanize-0.1.6.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/humanize/0.1.6/humanize-0.1.6.spaceapp",
           "sha256": "71ca650f615670a2b889cc74f5362ecc827a5caeb70aba5c8f1592a06872e663"
         },
         "requires": {
@@ -479,7 +479,7 @@
         "version": "0.1.5",
         "tag": "v0.1.5",
         "package": {
-          "url": "https://github.com/ericz-lab/summarize/releases/download/v0.1.5/summarize-0.1.5.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/summarize/0.1.5/summarize-0.1.5.spaceapp",
           "sha256": "54477bb52cb3375a969c7c1d33b5e06e737c26f7c89a982c2c77020164f8b17f"
         },
         "requires": {
@@ -523,7 +523,7 @@
         "version": "0.1.10",
         "tag": "v0.1.10",
         "package": {
-          "url": "https://github.com/ericz-lab/web-slides/releases/download/v0.1.10/web-slides-0.1.10.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/web-slides/0.1.10/web-slides-0.1.10.spaceapp",
           "sha256": "b5d855c0c3d6dd017a72e9faf29c5af0cebf8f0a8e56287179e1e6fae829afed"
         },
         "requires": {
