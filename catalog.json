@@ -321,7 +321,7 @@
         "version": "0.1.4",
         "tag": "v0.1.4",
         "package": {
-          "url": "https://github.com/ericz-lab/gongwen/releases/download/v0.1.4/gongwen-0.1.4.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/gongwen/0.1.4/gongwen-0.1.4.spaceapp",
           "sha256": "ed65bc30c42d6ac8e7b20f2cb43cedb0766461fb473fc21812a3cf349a34b683"
         },
         "requires": {
