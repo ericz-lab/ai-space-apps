@@ -285,7 +285,7 @@
         "version": "0.1.8",
         "tag": "v0.1.8",
         "package": {
-          "url": "https://github.com/ericz-lab/editable-ppt/releases/download/v0.1.8/editable-ppt-0.1.8.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/editable-ppt/0.1.8/editable-ppt-0.1.8.spaceapp",
           "sha256": "560ede5d7b690b3b96e3ec75028041ed1e1bbf10a0bd904bac4b300b10965eac"
         },
         "requires": {
