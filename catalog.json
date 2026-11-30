@@ -255,6 +255,118 @@
       }
     },
     {
+      "name": "editable-ppt",
+      "publisher": "ericz-lab",
+      "title": {
+        "en": "Editable PPT",
+        "zh": "图片转可编辑 PPT"
+      },
+      "description": {
+        "en": "Turn slide images, a PDF or an image-only deck into a PowerPoint whose text and shapes can be edited. Built on the open-source skill image-to-editable-ppt-skill by ningzimu (github.com/ningzimu/image-to-editable-ppt-skill, MIT).",
+        "zh": "把幻灯片图片、PDF 或只有图片的 PPT 变成文字和形状都能编辑的 PowerPoint。基于开源 skill image-to-editable-ppt-skill（作者 ningzimu，github.com/ningzimu/image-to-editable-ppt-skill，MIT）。"
+      },
+      "icon": "icons/editable-ppt.svg",
+      "repo": "https://github.com/ericz-lab/editable-ppt",
+      "license": "MIT",
+      "needs": [
+        "model"
+      ],
+      "online": [
+        {
+          "en": "Rebuilding pages needs an agent runtime and a picture model on the Space",
+          "zh": "重建页面需要 Space 上有智能体运行时和生图模型"
+        },
+        {
+          "en": "Needs Python 3.10 or newer on the machine",
+          "zh": "机器上需要 Python 3.10 或更新版本"
+        }
+      ],
+      "latest": {
+        "version": "0.1.8",
+        "tag": "v0.1.8",
+        "package": {
+          "url": "https://github.com/ericz-lab/editable-ppt/releases/download/v0.1.8/editable-ppt-0.1.8.spaceapp",
+          "sha256": "560ede5d7b690b3b96e3ec75028041ed1e1bbf10a0bd904bac4b300b10965eac"
+        },
+        "requires": {
+          "spaceApi": 1,
+          "bun": "1.3.0"
+        }
+      }
+    },
+    {
+      "name": "gongwen",
+      "publisher": "ericz-lab",
+      "title": {
+        "en": "Official Documents",
+        "zh": "公文写作"
+      },
+      "description": {
+        "en": "Pick a kind of Chinese official document, give the facts, and an agent writes it in the proper form, ready to download as a Word file. Built on the open-source skill official-document-skill by Liuxiangjian-ai (github.com/Liuxiangjian-ai/official-document-skill, MIT).",
+        "zh": "选一种公文文种，填上事实，智能体按规范格式写成公文，可以下载成 Word 文件。基于开源 skill official-document-skill（作者 Liuxiangjian-ai，github.com/Liuxiangjian-ai/official-document-skill，MIT）。"
+      },
+      "icon": "icons/gongwen.svg",
+      "repo": "https://github.com/ericz-lab/gongwen",
+      "license": "MIT",
+      "needs": [
+        "model"
+      ],
+      "online": [
+        {
+          "en": "Needs an agent runtime on the Space (Claude Code or Codex)",
+          "zh": "需要 Space 上有智能体运行时（Claude Code 或 Codex）"
+        }
+      ],
+      "latest": {
+        "version": "0.1.4",
+        "tag": "v0.1.4",
+        "package": {
+          "url": "https://github.com/ericz-lab/gongwen/releases/download/v0.1.4/gongwen-0.1.4.spaceapp",
+          "sha256": "ed65bc30c42d6ac8e7b20f2cb43cedb0766461fb473fc21812a3cf349a34b683"
+        },
+        "requires": {
+          "spaceApi": 1,
+          "bun": "1.3.0"
+        }
+      }
+    },
+    {
+      "name": "humanize",
+      "publisher": "ericz-lab",
+      "title": {
+        "en": "Humanize",
+        "zh": "去 AI 味"
+      },
+      "description": {
+        "en": "Paste a piece of writing and get an edit that removes machine-written patterns, with every change shown for you to accept or reject. Built on the open-source skills humanizer by blader (github.com/blader/humanizer, MIT) and Humanizer-zh by op7418 (github.com/op7418/Humanizer-zh, MIT).",
+        "zh": "粘贴一段文字，得到一份去掉机器写作痕迹的修改稿，每处改动都标出来，由你逐条接受或拒绝。基于开源 skill humanizer（作者 blader，github.com/blader/humanizer，MIT）和 Humanizer-zh（作者 op7418，github.com/op7418/Humanizer-zh，MIT）。"
+      },
+      "icon": "icons/humanize.svg",
+      "repo": "https://github.com/ericz-lab/humanize",
+      "license": "MIT",
+      "needs": [
+        "model"
+      ],
+      "online": [
+        {
+          "en": "Needs an agent runtime on the Space (Claude Code or Codex)",
+          "zh": "需要 Space 上有智能体运行时（Claude Code 或 Codex）"
+        }
+      ],
+      "latest": {
+        "version": "0.1.6",
+        "tag": "v0.1.6",
+        "package": {
+          "url": "https://github.com/ericz-lab/humanize/releases/download/v0.1.6/humanize-0.1.6.spaceapp",
+          "sha256": "71ca650f615670a2b889cc74f5362ecc827a5caeb70aba5c8f1592a06872e663"
+        },
+        "requires": {
+          "spaceApi": 1,
+          "bun": "1.3.0"
+        }
+      }
+    },
+    {
       "name": "lan-drop",
       "publisher": "ericz-lab",
       "title": {
@@ -325,6 +437,94 @@
         "sourcePackage": {
           "url": "https://bucket.ai-space.me/store/packages/photo-play/0.2.0/photo-play-0.2.0-source.spaceapp",
           "sha256": "9d3357d1b5ed3a06bb4284d2ae0b14ff344564e43726baf354ac458a53924c2b"
+        },
+        "requires": {
+          "spaceApi": 1,
+          "bun": "1.3.0"
+        }
+      }
+    },
+    {
+      "name": "summarize",
+      "publisher": "ericz-lab",
+      "title": {
+        "en": "Summarize",
+        "zh": "链接总结"
+      },
+      "description": {
+        "en": "Paste a link or drop a file and get a summary beside the full text, for web pages, videos, podcasts and documents. Content is extracted with the open-source tool and skill summarize by steipete (github.com/steipete/summarize, MIT).",
+        "zh": "粘贴一个链接或拖入一个文件，在全文旁边得到一份总结，适用于网页、视频、播客和文档。内容提取使用开源工具和 skill summarize（作者 steipete，github.com/steipete/summarize，MIT）。"
+      },
+      "icon": "icons/summarize.svg",
+      "repo": "https://github.com/ericz-lab/summarize",
+      "license": "MIT",
+      "needs": [
+        "model"
+      ],
+      "online": [
+        {
+          "en": "Reading links needs a connection, and Node 24 or newer on the machine",
+          "zh": "读取链接需要联网，机器上需要 Node 24 或更新版本"
+        },
+        {
+          "en": "Summaries and the conversation need a model",
+          "zh": "总结和对话需要模型"
+        },
+        {
+          "en": "Media without captions needs the Space's speech service",
+          "zh": "没有字幕的音视频需要 Space 的语音服务"
+        }
+      ],
+      "latest": {
+        "version": "0.1.5",
+        "tag": "v0.1.5",
+        "package": {
+          "url": "https://github.com/ericz-lab/summarize/releases/download/v0.1.5/summarize-0.1.5.spaceapp",
+          "sha256": "54477bb52cb3375a969c7c1d33b5e06e737c26f7c89a982c2c77020164f8b17f"
+        },
+        "requires": {
+          "spaceApi": 1,
+          "bun": "1.3.0"
+        }
+      }
+    },
+    {
+      "name": "web-slides",
+      "publisher": "ericz-lab",
+      "title": {
+        "en": "Web Slides",
+        "zh": "网页幻灯片"
+      },
+      "description": {
+        "en": "Describe a talk and an agent writes a web slide deck you can present, in a magazine or a Swiss style. Built on the open-source skill guizang-ppt-skill by op7418 (github.com/op7418/guizang-ppt-skill, AGPL-3.0).",
+        "zh": "说说你要讲什么，智能体按杂志风或瑞士风写一份可以直接放映的网页幻灯片。基于开源 skill guizang-ppt-skill（作者 op7418，github.com/op7418/guizang-ppt-skill，AGPL-3.0）。"
+      },
+      "icon": "icons/web-slides.svg",
+      "repo": "https://github.com/ericz-lab/web-slides",
+      "license": "AGPL-3.0",
+      "needs": [
+        "model"
+      ],
+      "online": [
+        {
+          "en": "Writing and changing a deck needs an agent runtime on the Space (Claude Code or Codex)",
+          "zh": "写和改幻灯片需要 Space 上有智能体运行时（Claude Code 或 Codex）"
+        },
+        {
+          "en": "Pictures in a deck need a picture model on the Space",
+          "zh": "幻灯片配图需要 Space 配了生图模型"
+        },
+        {
+          "en": "Decks load fonts and a few libraries from CDNs",
+          "zh": "幻灯片从 CDN 加载字体和少量库"
+        }
+      ],
+      "latest": {
+        "version": "0.1.10",
+        "tag": "v0.1.10",
+        "package": {
+          "url": "https://github.com/ericz-lab/web-slides/releases/download/v0.1.10/web-slides-0.1.10.spaceapp",
+          "sha256": "b5d855c0c3d6dd017a72e9faf29c5af0cebf8f0a8e56287179e1e6fae829afed"
         },
         "requires": {
           "spaceApi": 1,

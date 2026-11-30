@@ -1,0 +1,40 @@
+{
+  "name": "editable-ppt",
+  "publisher": "ericz-lab",
+  "title": {
+    "en": "Editable PPT",
+    "zh": "图片转可编辑 PPT"
+  },
+  "description": {
+    "en": "Turn slide images, a PDF or an image-only deck into a PowerPoint whose text and shapes can be edited. Built on the open-source skill image-to-editable-ppt-skill by ningzimu (github.com/ningzimu/image-to-editable-ppt-skill, MIT).",
+    "zh": "把幻灯片图片、PDF 或只有图片的 PPT 变成文字和形状都能编辑的 PowerPoint。基于开源 skill image-to-editable-ppt-skill（作者 ningzimu，github.com/ningzimu/image-to-editable-ppt-skill，MIT）。"
+  },
+  "icon": "icons/editable-ppt.svg",
+  "repo": "https://github.com/ericz-lab/editable-ppt",
+  "license": "MIT",
+  "needs": [
+    "model"
+  ],
+  "online": [
+    {
+      "en": "Rebuilding pages needs an agent runtime and a picture model on the Space",
+      "zh": "重建页面需要 Space 上有智能体运行时和生图模型"
+    },
+    {
+      "en": "Needs Python 3.10 or newer on the machine",
+      "zh": "机器上需要 Python 3.10 或更新版本"
+    }
+  ],
+  "latest": {
+    "version": "0.1.8",
+    "tag": "v0.1.8",
+    "package": {
+      "url": "https://github.com/ericz-lab/editable-ppt/releases/download/v0.1.8/editable-ppt-0.1.8.spaceapp",
+      "sha256": "560ede5d7b690b3b96e3ec75028041ed1e1bbf10a0bd904bac4b300b10965eac"
+    },
+    "requires": {
+      "spaceApi": 1,
+      "bun": "1.3.0"
+    }
+  }
+}

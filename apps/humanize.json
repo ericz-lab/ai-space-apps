@@ -1,0 +1,36 @@
+{
+  "name": "humanize",
+  "publisher": "ericz-lab",
+  "title": {
+    "en": "Humanize",
+    "zh": "去 AI 味"
+  },
+  "description": {
+    "en": "Paste a piece of writing and get an edit that removes machine-written patterns, with every change shown for you to accept or reject. Built on the open-source skills humanizer by blader (github.com/blader/humanizer, MIT) and Humanizer-zh by op7418 (github.com/op7418/Humanizer-zh, MIT).",
+    "zh": "粘贴一段文字，得到一份去掉机器写作痕迹的修改稿，每处改动都标出来，由你逐条接受或拒绝。基于开源 skill humanizer（作者 blader，github.com/blader/humanizer，MIT）和 Humanizer-zh（作者 op7418，github.com/op7418/Humanizer-zh，MIT）。"
+  },
+  "icon": "icons/humanize.svg",
+  "repo": "https://github.com/ericz-lab/humanize",
+  "license": "MIT",
+  "needs": [
+    "model"
+  ],
+  "online": [
+    {
+      "en": "Needs an agent runtime on the Space (Claude Code or Codex)",
+      "zh": "需要 Space 上有智能体运行时（Claude Code 或 Codex）"
+    }
+  ],
+  "latest": {
+    "version": "0.1.6",
+    "tag": "v0.1.6",
+    "package": {
+      "url": "https://github.com/ericz-lab/humanize/releases/download/v0.1.6/humanize-0.1.6.spaceapp",
+      "sha256": "71ca650f615670a2b889cc74f5362ecc827a5caeb70aba5c8f1592a06872e663"
+    },
+    "requires": {
+      "spaceApi": 1,
+      "bun": "1.3.0"
+    }
+  }
+}

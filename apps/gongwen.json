@@ -1,0 +1,36 @@
+{
+  "name": "gongwen",
+  "publisher": "ericz-lab",
+  "title": {
+    "en": "Official Documents",
+    "zh": "公文写作"
+  },
+  "description": {
+    "en": "Pick a kind of Chinese official document, give the facts, and an agent writes it in the proper form, ready to download as a Word file. Built on the open-source skill official-document-skill by Liuxiangjian-ai (github.com/Liuxiangjian-ai/official-document-skill, MIT).",
+    "zh": "选一种公文文种，填上事实，智能体按规范格式写成公文，可以下载成 Word 文件。基于开源 skill official-document-skill（作者 Liuxiangjian-ai，github.com/Liuxiangjian-ai/official-document-skill，MIT）。"
+  },
+  "icon": "icons/gongwen.svg",
+  "repo": "https://github.com/ericz-lab/gongwen",
+  "license": "MIT",
+  "needs": [
+    "model"
+  ],
+  "online": [
+    {
+      "en": "Needs an agent runtime on the Space (Claude Code or Codex)",
+      "zh": "需要 Space 上有智能体运行时（Claude Code 或 Codex）"
+    }
+  ],
+  "latest": {
+    "version": "0.1.4",
+    "tag": "v0.1.4",
+    "package": {
+      "url": "https://github.com/ericz-lab/gongwen/releases/download/v0.1.4/gongwen-0.1.4.spaceapp",
+      "sha256": "ed65bc30c42d6ac8e7b20f2cb43cedb0766461fb473fc21812a3cf349a34b683"
+    },
+    "requires": {
+      "spaceApi": 1,
+      "bun": "1.3.0"
+    }
+  }
+}
