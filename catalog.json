@@ -603,7 +603,7 @@
         "version": "0.1.4",
         "tag": "v0.1.4",
         "package": {
-          "url": "https://github.com/ericz-lab/table-analysis/releases/download/v0.1.4/table-analysis-0.1.4.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/table-analysis/0.1.4/table-analysis-0.1.4.spaceapp",
           "sha256": "8b7b591735a86575603a2fcfa6b1cb0633d9690386241713eb6f66093d1be51f"
         },
         "requires": {
