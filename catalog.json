@@ -405,11 +405,11 @@
         "version": "0.1.0",
         "tag": "v0.1.0",
         "package": {
-          "url": "https://github.com/ericz-lab/hairstyle/releases/download/v0.1.0/hairstyle-0.1.0.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/hairstyle/0.1.0/hairstyle-0.1.0.spaceapp",
           "sha256": "3a9c0cbdb43ef27b70cc16e1dad42d6feb62af061f442058ed778cdb58938102"
         },
         "sourcePackage": {
-          "url": "https://github.com/ericz-lab/hairstyle/releases/download/v0.1.0/hairstyle-0.1.0-source.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/hairstyle/0.1.0/hairstyle-0.1.0-source.spaceapp",
           "sha256": "7e54bd685fb7e71b8fca05e0b335ebb0bc752394b5c60e73e5343309e38c3f0a"
         },
         "requires": {
