@@ -1,0 +1,36 @@
+{
+  "name": "outfit-studio",
+  "publisher": "ericz-lab",
+  "title": {
+    "en": "Outfit Studio",
+    "zh": "AI 换装"
+  },
+  "description": {
+    "en": "Try on new outfits from a person photo with a garment reference or description, compare before and after, and keep a lookbook.",
+    "zh": "上传人物照片与服装参考图或穿搭描述，一键 AI 换装试衣，支持前后对比与历史画廊。"
+  },
+  "icon": "icons/outfit-studio.svg",
+  "repo": "https://github.com/ericz-lab/outfit-studio",
+  "license": "MIT",
+  "needs": [
+    "model"
+  ],
+  "online": [
+    {
+      "en": "New outfits need the Space's image model (a codex runtime by default); generating sends your photos to it",
+      "zh": "生成新穿搭需要 Space 的图像模型（默认 codex 运行时），照片会发给该模型"
+    }
+  ],
+  "latest": {
+    "version": "0.1.2",
+    "tag": "v0.1.2",
+    "package": {
+      "url": "https://github.com/ericz-lab/outfit-studio/releases/download/v0.1.2/outfit-studio-0.1.2.spaceapp",
+      "sha256": "5eb715f0143b55f13f45d3c23c33d4fd8840d0b7a5b9840f26b5d48e113d51ab"
+    },
+    "requires": {
+      "spaceApi": 1,
+      "bun": "1.3.0"
+    }
+  }
+}
