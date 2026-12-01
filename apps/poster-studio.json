@@ -1,0 +1,36 @@
+{
+  "name": "poster-studio",
+  "publisher": "ericz-lab",
+  "title": {
+    "en": "Poster Studio",
+    "zh": "海报工坊"
+  },
+  "description": {
+    "en": "Design posters, social covers, and visual cards with AI art, curated typography presets, live layout controls, and crisp PNG export.",
+    "zh": "轻量化高审美海报与封面排版工作台，支持 AI 文案配图、精选视觉模板、实时排版与高清 PNG/SVG 导出。"
+  },
+  "icon": "icons/poster-studio.svg",
+  "repo": "https://github.com/ericz-lab/poster-studio",
+  "license": "MIT",
+  "needs": [
+    "model"
+  ],
+  "online": [
+    {
+      "en": "AI copywriting and background artwork generation send your brief (and optional reference photo) to the Space's text and picture models",
+      "zh": "AI 文案排版与背景图生成会将简报（及可选参考图）发给 Space 的文本与图像模型"
+    }
+  ],
+  "latest": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "package": {
+      "url": "https://github.com/ericz-lab/poster-studio/releases/download/v0.1.1/poster-studio-0.1.1.spaceapp",
+      "sha256": "364321364780e1dee38ad6f015224fb72a24411d4facc451b81bd661f630be59"
+    },
+    "requires": {
+      "spaceApi": 1,
+      "bun": "1.3.0"
+    }
+  }
+}

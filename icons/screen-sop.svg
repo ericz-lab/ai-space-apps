@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="screenSopBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1929"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#screenSopBg)"/>
+  <!-- Technical broadcast viewport frame -->
+  <rect x="8" y="10" width="38" height="26" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <!-- Corner viewfinder ticks -->
+  <path d="M13 18v-3h3M41 18v-3h-3M13 28v3h3M41 28v3h-3" fill="none" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Broadcast red REC lamp -->
+  <circle cx="17" cy="20" r="3.4" fill="#ef4444"/>
+  <circle cx="17" cy="20" r="5.5" fill="none" stroke="#ef4444" stroke-opacity="0.45" stroke-width="1.4"/>
+  <!-- Timecode bar in viewport -->
+  <rect x="24" y="18.5" width="14" height="3" rx="1.5" fill="#e0f2fe"/>
+  <rect x="24" y="24.5" width="9" height="2.4" rx="1.2" fill="#38bdf8"/>
+  <!-- Stepped technical handbook card with vertical timeline spine -->
+  <rect x="22" y="28" width="34" height="27" rx="4" fill="#ffffff"/>
+  <line x1="29" y1="35" x2="29" y2="48" stroke="#bae6fd" stroke-width="2"/>
+  <circle cx="29" cy="35" r="3" fill="#0284c7"/>
+  <rect x="35" y="33.5" width="16" height="3" rx="1.5" fill="#0f172a"/>
+  <circle cx="29" cy="43" r="3" fill="#0d9488"/>
+  <rect x="35" y="41.5" width="13" height="3" rx="1.5" fill="#475569"/>
+  <circle cx="29" cy="50" r="2.5" fill="#ef4444"/>
+  <rect x="35" y="48.8" width="10" height="2.5" rx="1.25" fill="#0284c7"/>
+</svg>
