@@ -1,0 +1,36 @@
+{
+  "name": "flashcard-coach",
+  "publisher": "ericz-lab",
+  "title": {
+    "en": "Flashcard Coach",
+    "zh": "AI 闪卡教练"
+  },
+  "description": {
+    "en": "Turn notes and study materials into spaced-repetition flashcards with AI quizzes and daily review coaching.",
+    "zh": "将笔记与学习资料转化为间隔重复闪卡，搭配 SM-2 调度、AI 情境测验与每日复习教练。"
+  },
+  "icon": "icons/flashcard-coach.svg",
+  "repo": "https://github.com/ericz-lab/flashcard-coach",
+  "license": "MIT",
+  "needs": [
+    "model"
+  ],
+  "online": [
+    {
+      "en": "AI flashcard generation, situational quizzes, grading, and mnemonics send the relevant study text to the Space's model",
+      "zh": "AI 制卡、情境抽考、评分与助记词生成会将相关学习文本发给 Space 的模型"
+    }
+  ],
+  "latest": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "package": {
+      "url": "https://github.com/ericz-lab/flashcard-coach/releases/download/v0.1.1/flashcard-coach-0.1.1.spaceapp",
+      "sha256": "67983ab5689a87495d51c0a9f36d583394f1e0356f5641d29338b9e59cff9970"
+    },
+    "requires": {
+      "spaceApi": 1,
+      "bun": "1.3.0"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "screen-sop",
+  "publisher": "ericz-lab",
+  "title": {
+    "en": "Screen SOP",
+    "zh": "录屏转图文"
+  },
+  "description": {
+    "en": "Record your screen or drop a local video to extract keyframe screenshots, transcribe narration, and generate illustrated step-by-step tutorials.",
+    "zh": "录制屏幕或拖入本地视频，自动提取关键帧截图、转录旁白并生成带标注的图文步骤教程与 SOP 手册。"
+  },
+  "icon": "icons/screen-sop.svg",
+  "repo": "https://github.com/ericz-lab/screen-sop",
+  "license": "MIT",
+  "needs": [
+    "model"
+  ],
+  "online": [
+    {
+      "en": "Multimodal step synthesis and optional audio transcription send extracted keyframes and audio to the Space's model and speech services",
+      "zh": "多模态图文步骤生成与可选语音转写会将抽取的关键帧和音频发给 Space 的模型与语音服务"
+    }
+  ],
+  "latest": {
+    "version": "0.1.1",
+    "tag": "v0.1.1",
+    "package": {
+      "url": "https://github.com/ericz-lab/screen-sop/releases/download/v0.1.1/screen-sop-0.1.1.spaceapp",
+      "sha256": "59b8cde233a1eda3ac5e7d98ca9b1bdbcce78c93bac7054f9bb7ffd15b92daae"
+    },
+    "requires": {
+      "spaceApi": 1,
+      "bun": "1.3.0"
+    }
+  }
+}
