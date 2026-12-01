@@ -1,0 +1,40 @@
+{
+  "name": "hairstyle",
+  "publisher": "ericz-lab",
+  "title": {
+    "en": "Hairstyle Try-On",
+    "zh": "换发型"
+  },
+  "description": {
+    "en": "Try on hairstyles and hair colors on your own photo - pick from 98 cuts and 30 colors, get the same angle or four views, then compare with the original and download.",
+    "zh": "上传一张照片试发型和发色：98 款发型、30 种发色，可出原图角度或四视图，能和原图拖动对比，也能下载。"
+  },
+  "icon": "icons/hairstyle.svg",
+  "repo": "https://github.com/ericz-lab/hairstyle",
+  "license": "MIT",
+  "needs": [
+    "model"
+  ],
+  "online": [
+    {
+      "en": "New results need the Space's image model (a codex runtime); generating sends your photo to it",
+      "zh": "生成新发型需要 Space 的图像模型（codex 运行时），照片会发给该模型"
+    }
+  ],
+  "latest": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "package": {
+      "url": "https://github.com/ericz-lab/hairstyle/releases/download/v0.1.0/hairstyle-0.1.0.spaceapp",
+      "sha256": "3a9c0cbdb43ef27b70cc16e1dad42d6feb62af061f442058ed778cdb58938102"
+    },
+    "sourcePackage": {
+      "url": "https://github.com/ericz-lab/hairstyle/releases/download/v0.1.0/hairstyle-0.1.0-source.spaceapp",
+      "sha256": "7e54bd685fb7e71b8fca05e0b335ebb0bc752394b5c60e73e5343309e38c3f0a"
+    },
+    "requires": {
+      "spaceApi": 1,
+      "bun": "1.3.0"
+    }
+  }
+}
