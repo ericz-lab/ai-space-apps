@@ -1,0 +1,36 @@
+{
+  "name": "illustrate",
+  "publisher": "ericz-lab",
+  "title": {
+    "en": "Article Illustrations",
+    "zh": "文章配图"
+  },
+  "description": {
+    "en": "Paste an article and an agent plans and draws hand-drawn pictures for it, which you can redraw one by one. Built on the open-source skill Ian Xiaohei Illustrations by Ian (github.com/helloianneo/ian-xiaohei-illustrations, MIT).",
+    "zh": "贴一篇文章，智能体规划在哪里配图、画出手绘风的配图，每张都能单独重画。基于开源 skill Ian Xiaohei Illustrations（作者 Ian，github.com/helloianneo/ian-xiaohei-illustrations，MIT）。"
+  },
+  "icon": "icons/illustrate.svg",
+  "repo": "https://github.com/ericz-lab/illustrate",
+  "license": "MIT",
+  "needs": [
+    "model"
+  ],
+  "online": [
+    {
+      "en": "Planning and drawing need an agent runtime and a picture model on the Space",
+      "zh": "规划和画图需要 Space 上有智能体运行时和生图模型"
+    }
+  ],
+  "latest": {
+    "version": "0.1.3",
+    "tag": "v0.1.3",
+    "package": {
+      "url": "https://github.com/ericz-lab/illustrate/releases/download/v0.1.3/illustrate-0.1.3.spaceapp",
+      "sha256": "f3336ec83cc8be37f2807700a80e0e2b6935f6c5818ab3a7f5dd85e4bd9ed4ae"
+    },
+    "requires": {
+      "spaceApi": 1,
+      "bun": "1.3.0"
+    }
+  }
+}

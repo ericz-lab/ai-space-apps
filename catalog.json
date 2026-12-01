@@ -255,6 +255,54 @@
       }
     },
     {
+      "name": "cubby",
+      "publisher": "ericz-lab",
+      "title": {
+        "en": "Cubby",
+        "zh": "Cubby 万能收藏"
+      },
+      "description": {
+        "en": "Keeps anything in one place on your own machine (web pages with a full snapshot, X posts, pictures, notes and videos), with AI summaries, tags and topics through the Space's model service.",
+        "zh": "把网页（含完整快照）、X 帖子、图片、文字和视频收在自己电脑上，AI 经空间的模型服务写摘要、打标签、归主题。"
+      },
+      "icon": "icons/cubby.svg",
+      "repo": "https://github.com/ericz-lab/cubby",
+      "license": "MIT",
+      "needs": [
+        "model"
+      ],
+      "online": [
+        {
+          "en": "Keeping web pages, X posts and video links needs a connection",
+          "zh": "收藏网页、X 帖子和视频链接需要联网"
+        },
+        {
+          "en": "Summaries, tags and topics need a model",
+          "zh": "摘要、标签和主题需要模型"
+        },
+        {
+          "en": "Page screenshots need Chrome, and video downloads need yt-dlp and ffmpeg, on the machine",
+          "zh": "网页截图需要机器上有 Chrome，下载视频需要 yt-dlp 和 ffmpeg"
+        }
+      ],
+      "latest": {
+        "version": "0.1.0",
+        "tag": "v0.1.0",
+        "package": {
+          "url": "https://github.com/ericz-lab/cubby/releases/download/v0.1.0/cubby-0.1.0.spaceapp",
+          "sha256": "59951f130a6ebfa53ef63d1c72a084b3ef03e378f55614fba42eb85b73565482"
+        },
+        "sourcePackage": {
+          "url": "https://github.com/ericz-lab/cubby/releases/download/v0.1.0/cubby-0.1.0-source.spaceapp",
+          "sha256": "f8294a06777bfb7275a0de8e18d3e906cb35dd8aa5ab0486678823b3d365d44c"
+        },
+        "requires": {
+          "spaceApi": 1,
+          "bun": "1.3.0"
+        }
+      }
+    },
+    {
       "name": "editable-ppt",
       "publisher": "ericz-lab",
       "title": {
@@ -359,6 +407,42 @@
         "package": {
           "url": "https://bucket.ai-space.me/store/packages/humanize/0.1.6/humanize-0.1.6.spaceapp",
           "sha256": "71ca650f615670a2b889cc74f5362ecc827a5caeb70aba5c8f1592a06872e663"
+        },
+        "requires": {
+          "spaceApi": 1,
+          "bun": "1.3.0"
+        }
+      }
+    },
+    {
+      "name": "illustrate",
+      "publisher": "ericz-lab",
+      "title": {
+        "en": "Article Illustrations",
+        "zh": "文章配图"
+      },
+      "description": {
+        "en": "Paste an article and an agent plans and draws hand-drawn pictures for it, which you can redraw one by one. Built on the open-source skill Ian Xiaohei Illustrations by Ian (github.com/helloianneo/ian-xiaohei-illustrations, MIT).",
+        "zh": "贴一篇文章，智能体规划在哪里配图、画出手绘风的配图，每张都能单独重画。基于开源 skill Ian Xiaohei Illustrations（作者 Ian，github.com/helloianneo/ian-xiaohei-illustrations，MIT）。"
+      },
+      "icon": "icons/illustrate.svg",
+      "repo": "https://github.com/ericz-lab/illustrate",
+      "license": "MIT",
+      "needs": [
+        "model"
+      ],
+      "online": [
+        {
+          "en": "Planning and drawing need an agent runtime and a picture model on the Space",
+          "zh": "规划和画图需要 Space 上有智能体运行时和生图模型"
+        }
+      ],
+      "latest": {
+        "version": "0.1.3",
+        "tag": "v0.1.3",
+        "package": {
+          "url": "https://github.com/ericz-lab/illustrate/releases/download/v0.1.3/illustrate-0.1.3.spaceapp",
+          "sha256": "f3336ec83cc8be37f2807700a80e0e2b6935f6c5818ab3a7f5dd85e4bd9ed4ae"
         },
         "requires": {
           "spaceApi": 1,
@@ -481,6 +565,46 @@
         "package": {
           "url": "https://bucket.ai-space.me/store/packages/summarize/0.1.5/summarize-0.1.5.spaceapp",
           "sha256": "54477bb52cb3375a969c7c1d33b5e06e737c26f7c89a982c2c77020164f8b17f"
+        },
+        "requires": {
+          "spaceApi": 1,
+          "bun": "1.3.0"
+        }
+      }
+    },
+    {
+      "name": "table-analysis",
+      "publisher": "ericz-lab",
+      "title": {
+        "en": "Table Analysis",
+        "zh": "表格分析"
+      },
+      "description": {
+        "en": "Drop a CSV or Excel file to run data quality checks, SQL-backed charts, and traceable findings. Built on the open-source skills data-analytics-skills by Nimrod Fisher (github.com/nimrodfisher/data-analytics-skills, MIT).",
+        "zh": "拖入 CSV 或 Excel 表格，自动完成数据质量检查、可追溯 SQL 查询、图表与结论报告。基于开源 skill data-analytics-skills（作者 Nimrod Fisher，github.com/nimrodfisher/data-analytics-skills，MIT）。"
+      },
+      "icon": "icons/table-analysis.svg",
+      "repo": "https://github.com/ericz-lab/table-analysis",
+      "license": "MIT",
+      "needs": [
+        "model"
+      ],
+      "online": [
+        {
+          "en": "Findings, charts and follow-ups need an agent runtime on the Space",
+          "zh": "结论、图表和追问需要 Space 上有智能体运行时"
+        },
+        {
+          "en": "Needs Python 3.11 to 3.13 on the machine, and a connection on first use to install its packages",
+          "zh": "机器上需要 Python 3.11 到 3.13，首次使用需要联网安装依赖"
+        }
+      ],
+      "latest": {
+        "version": "0.1.4",
+        "tag": "v0.1.4",
+        "package": {
+          "url": "https://github.com/ericz-lab/table-analysis/releases/download/v0.1.4/table-analysis-0.1.4.spaceapp",
+          "sha256": "8b7b591735a86575603a2fcfa6b1cb0633d9690386241713eb6f66093d1be51f"
         },
         "requires": {
           "spaceApi": 1,
