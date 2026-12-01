@@ -25,7 +25,7 @@
     "version": "0.1.1",
     "tag": "v0.1.1",
     "package": {
-      "url": "https://github.com/ericz-lab/slide-craft/releases/download/v0.1.1/slide-craft-0.1.1.spaceapp",
+      "url": "https://bucket.ai-space.me/store/packages/slide-craft/0.1.1/slide-craft-0.1.1.spaceapp",
       "sha256": "2324337b7ce71f57ef7074fe89e1201482937e3bc9a1b5ab01e5952e57b10cf7"
     },
     "requires": {
