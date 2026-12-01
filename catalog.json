@@ -248,7 +248,7 @@
         "version": "0.1.3",
         "tag": "v0.1.3",
         "package": {
-          "url": "https://github.com/ericz-lab/ai-upscale/releases/download/v0.1.3/ai-upscale-0.1.3.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/ai-upscale/0.1.3/ai-upscale-0.1.3.spaceapp",
           "sha256": "8fd3d50d2da7113c6933707c4e6a914e4185535631b2e0824d8e7d7b31826c52"
         },
         "requires": {
@@ -751,7 +751,7 @@
         "version": "0.1.3",
         "tag": "v0.1.3",
         "package": {
-          "url": "https://github.com/ericz-lab/watermark-eraser/releases/download/v0.1.3/watermark-eraser-0.1.3.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/watermark-eraser/0.1.3/watermark-eraser-0.1.3.spaceapp",
           "sha256": "4e1775c0cce9a9c20e0b0bb7fcc69341ff88685a388f2e3857e62acd17473f33"
         },
         "requires": {
