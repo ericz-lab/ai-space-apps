@@ -405,7 +405,7 @@
         "version": "0.1.1",
         "tag": "v0.1.1",
         "package": {
-          "url": "https://github.com/ericz-lab/flashcard-coach/releases/download/v0.1.1/flashcard-coach-0.1.1.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/flashcard-coach/0.1.1/flashcard-coach-0.1.1.spaceapp",
           "sha256": "67983ab5689a87495d51c0a9f36d583394f1e0356f5641d29338b9e59cff9970"
         },
         "requires": {
@@ -703,7 +703,7 @@
         "version": "0.1.1",
         "tag": "v0.1.1",
         "package": {
-          "url": "https://github.com/ericz-lab/poster-studio/releases/download/v0.1.1/poster-studio-0.1.1.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/poster-studio/0.1.1/poster-studio-0.1.1.spaceapp",
           "sha256": "364321364780e1dee38ad6f015224fb72a24411d4facc451b81bd661f630be59"
         },
         "requires": {
@@ -739,7 +739,7 @@
         "version": "0.1.1",
         "tag": "v0.1.1",
         "package": {
-          "url": "https://github.com/ericz-lab/screen-sop/releases/download/v0.1.1/screen-sop-0.1.1.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/screen-sop/0.1.1/screen-sop-0.1.1.spaceapp",
           "sha256": "59b8cde233a1eda3ac5e7d98ca9b1bdbcce78c93bac7054f9bb7ffd15b92daae"
         },
         "requires": {
@@ -775,7 +775,7 @@
         "version": "0.1.1",
         "tag": "v0.1.1",
         "package": {
-          "url": "https://github.com/ericz-lab/slide-craft/releases/download/v0.1.1/slide-craft-0.1.1.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/slide-craft/0.1.1/slide-craft-0.1.1.spaceapp",
           "sha256": "2324337b7ce71f57ef7074fe89e1201482937e3bc9a1b5ab01e5952e57b10cf7"
         },
         "requires": {

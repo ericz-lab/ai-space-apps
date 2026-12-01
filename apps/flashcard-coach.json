@@ -25,7 +25,7 @@
     "version": "0.1.1",
     "tag": "v0.1.1",
     "package": {
-      "url": "https://github.com/ericz-lab/flashcard-coach/releases/download/v0.1.1/flashcard-coach-0.1.1.spaceapp",
+      "url": "https://bucket.ai-space.me/store/packages/flashcard-coach/0.1.1/flashcard-coach-0.1.1.spaceapp",
       "sha256": "67983ab5689a87495d51c0a9f36d583394f1e0356f5641d29338b9e59cff9970"
     },
     "requires": {

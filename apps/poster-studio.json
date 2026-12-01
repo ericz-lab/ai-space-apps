@@ -25,7 +25,7 @@
     "version": "0.1.1",
     "tag": "v0.1.1",
     "package": {
-      "url": "https://github.com/ericz-lab/poster-studio/releases/download/v0.1.1/poster-studio-0.1.1.spaceapp",
+      "url": "https://bucket.ai-space.me/store/packages/poster-studio/0.1.1/poster-studio-0.1.1.spaceapp",
       "sha256": "364321364780e1dee38ad6f015224fb72a24411d4facc451b81bd661f630be59"
     },
     "requires": {

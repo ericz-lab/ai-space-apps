@@ -25,7 +25,7 @@
     "version": "0.1.1",
     "tag": "v0.1.1",
     "package": {
-      "url": "https://github.com/ericz-lab/screen-sop/releases/download/v0.1.1/screen-sop-0.1.1.spaceapp",
+      "url": "https://bucket.ai-space.me/store/packages/screen-sop/0.1.1/screen-sop-0.1.1.spaceapp",
       "sha256": "59b8cde233a1eda3ac5e7d98ca9b1bdbcce78c93bac7054f9bb7ffd15b92daae"
     },
     "requires": {
