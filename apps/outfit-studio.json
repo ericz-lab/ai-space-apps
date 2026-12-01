@@ -25,7 +25,7 @@
     "version": "0.1.2",
     "tag": "v0.1.2",
     "package": {
-      "url": "https://github.com/ericz-lab/outfit-studio/releases/download/v0.1.2/outfit-studio-0.1.2.spaceapp",
+      "url": "https://bucket.ai-space.me/store/packages/outfit-studio/0.1.2/outfit-studio-0.1.2.spaceapp",
       "sha256": "5eb715f0143b55f13f45d3c23c33d4fd8840d0b7a5b9840f26b5d48e113d51ab"
     },
     "requires": {
