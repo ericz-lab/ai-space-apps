@@ -289,11 +289,11 @@
         "version": "0.1.0",
         "tag": "v0.1.0",
         "package": {
-          "url": "https://github.com/ericz-lab/cubby/releases/download/v0.1.0/cubby-0.1.0.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/cubby/0.1.0/cubby-0.1.0.spaceapp",
           "sha256": "59951f130a6ebfa53ef63d1c72a084b3ef03e378f55614fba42eb85b73565482"
         },
         "sourcePackage": {
-          "url": "https://github.com/ericz-lab/cubby/releases/download/v0.1.0/cubby-0.1.0-source.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/cubby/0.1.0/cubby-0.1.0-source.spaceapp",
           "sha256": "f8294a06777bfb7275a0de8e18d3e906cb35dd8aa5ab0486678823b3d365d44c"
         },
         "requires": {
@@ -441,7 +441,7 @@
         "version": "0.1.3",
         "tag": "v0.1.3",
         "package": {
-          "url": "https://github.com/ericz-lab/illustrate/releases/download/v0.1.3/illustrate-0.1.3.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/illustrate/0.1.3/illustrate-0.1.3.spaceapp",
           "sha256": "f3336ec83cc8be37f2807700a80e0e2b6935f6c5818ab3a7f5dd85e4bd9ed4ae"
         },
         "requires": {
@@ -603,7 +603,7 @@
         "version": "0.1.4",
         "tag": "v0.1.4",
         "package": {
-          "url": "https://github.com/ericz-lab/table-analysis/releases/download/v0.1.4/table-analysis-0.1.4.spaceapp",
+          "url": "https://bucket.ai-space.me/store/packages/table-analysis/0.1.4/table-analysis-0.1.4.spaceapp",
           "sha256": "8b7b591735a86575603a2fcfa6b1cb0633d9690386241713eb6f66093d1be51f"
         },
         "requires": {

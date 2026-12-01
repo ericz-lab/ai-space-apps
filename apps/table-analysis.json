@@ -1,0 +1,40 @@
+{
+  "name": "table-analysis",
+  "publisher": "ericz-lab",
+  "title": {
+    "en": "Table Analysis",
+    "zh": "表格分析"
+  },
+  "description": {
+    "en": "Drop a CSV or Excel file to run data quality checks, SQL-backed charts, and traceable findings. Built on the open-source skills data-analytics-skills by Nimrod Fisher (github.com/nimrodfisher/data-analytics-skills, MIT).",
+    "zh": "拖入 CSV 或 Excel 表格，自动完成数据质量检查、可追溯 SQL 查询、图表与结论报告。基于开源 skill data-analytics-skills（作者 Nimrod Fisher，github.com/nimrodfisher/data-analytics-skills，MIT）。"
+  },
+  "icon": "icons/table-analysis.svg",
+  "repo": "https://github.com/ericz-lab/table-analysis",
+  "license": "MIT",
+  "needs": [
+    "model"
+  ],
+  "online": [
+    {
+      "en": "Findings, charts and follow-ups need an agent runtime on the Space",
+      "zh": "结论、图表和追问需要 Space 上有智能体运行时"
+    },
+    {
+      "en": "Needs Python 3.11 to 3.13 on the machine, and a connection on first use to install its packages",
+      "zh": "机器上需要 Python 3.11 到 3.13，首次使用需要联网安装依赖"
+    }
+  ],
+  "latest": {
+    "version": "0.1.4",
+    "tag": "v0.1.4",
+    "package": {
+      "url": "https://bucket.ai-space.me/store/packages/table-analysis/0.1.4/table-analysis-0.1.4.spaceapp",
+      "sha256": "8b7b591735a86575603a2fcfa6b1cb0633d9690386241713eb6f66093d1be51f"
+    },
+    "requires": {
+      "spaceApi": 1,
+      "bun": "1.3.0"
+    }
+  }
+}
