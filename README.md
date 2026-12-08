@@ -21,7 +21,7 @@ Every Space reads this repository's `catalog.json` unless `SPACE_APP_CATALOG` sa
 | `apps/<name>.json` | An app: title and description (English, optional Chinese), icon, repository, license, what it needs, what only works online, and its latest release. |
 | `icons/` | Icons the entries point to by relative path. |
 | `schema/catalog.schema.json` | The format as JSON Schema. `scripts/lib.ts` holds the same rules and the checks a schema cannot make. |
-| `scripts/` | `build.ts` (`--check` in CI), `validate.ts` (`--fetch` downloads every release and checks checksum, app, version and signature), `release-entry.ts` (point an app at a new release), `add-publisher.ts`. |
+| `scripts/` | `build.ts` (`--check` in CI), `validate.ts` (`--fetch` downloads every release and checks checksum, app, version and signature; it sends `x-ai-space-check: 1` so these downloads are not counted), `release-entry.ts` (point an app at a new release), `add-publisher.ts`. |
 
 ## The store
 

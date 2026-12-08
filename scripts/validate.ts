@@ -2,7 +2,9 @@
  * `bun scripts/validate.ts [--fetch] [CATALOG]`: check a catalog (default: ./catalog.json) the way
  * a Space reads it. With `--fetch`, also download every released package and check that its
  * SHA-256 is the catalog's, that it is the app and version the entry says, and that it is signed
- * by the entry's publisher. Icons and repositories are fetched too.
+ * by the entry's publisher. Icons and repositories are fetched too. Package downloads carry
+ * `x-ai-space-check: 1`, so the store's download counter (bucket.ai-space.me) does not count
+ * these checks as installs.
  */
 import { dirname, resolve } from "node:path";
 import { parseCatalog, readPackage, sha256 } from "./lib.ts";
@@ -34,7 +36,7 @@ for (const app of catalog.apps) {
   for (const [variant, pkg] of [["package", app.latest.package], ["sourcePackage", app.latest.sourcePackage]] as const) {
     if (!pkg) continue;
     const url = new URL(pkg.url, base);
-    const res = await fetch(url, { redirect: "follow" }).catch((e) => e as Error);
+    const res = await fetch(url, { redirect: "follow", headers: { "x-ai-space-check": "1" } }).catch((e) => e as Error);
     if (res instanceof Error || !res.ok) { fail(`${variant}: ${url} could not be downloaded`); continue; }
     const bytes = new Uint8Array(await res.arrayBuffer());
     if (sha256(bytes) !== pkg.sha256) { fail(`${variant}: sha256 is ${sha256(bytes)}, the catalog says ${pkg.sha256}`); continue; }
