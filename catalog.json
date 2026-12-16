@@ -35,15 +35,15 @@
         }
       ],
       "latest": {
-        "version": "0.2.3",
-        "tag": "v0.2.3",
+        "version": "0.2.4",
+        "tag": "v0.2.4",
         "package": {
-          "url": "https://bucket.ai-space.me/store/packages/ai-todo/0.2.3/ai-todo-0.2.3.spaceapp",
-          "sha256": "1e2567506f9eb33cc496a7f4743e229522296aaa867fba5e1e45b96fec670d17"
+          "url": "https://bucket.ai-space.me/store/packages/ai-todo/0.2.4/ai-todo-0.2.4.spaceapp",
+          "sha256": "46c20b9668e061c3a4b41b596b3b13310032c0b7ecd455db7e9f9f1a17c2311b"
         },
         "sourcePackage": {
-          "url": "https://bucket.ai-space.me/store/packages/ai-todo/0.2.3/ai-todo-0.2.3-source.spaceapp",
-          "sha256": "3a483dac3bf4b51bbf9a9e89b2a39ae6c6c7c4f90a5865afb475e20ebc58c4a1"
+          "url": "https://bucket.ai-space.me/store/packages/ai-todo/0.2.4/ai-todo-0.2.4-source.spaceapp",
+          "sha256": "550eb7522cc3f433df04d87cbf9326a49c789a748f569c5d489f798f5b514f50"
         },
         "requires": {
           "spaceApi": 1,
