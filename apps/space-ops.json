@@ -28,15 +28,15 @@
     }
   ],
   "latest": {
-    "version": "0.2.1",
-    "tag": "v0.2.1",
+    "version": "0.2.2",
+    "tag": "v0.2.2",
     "package": {
-      "url": "https://bucket.ai-space.me/store/packages/space-ops/0.2.1/space-ops-0.2.1.spaceapp",
-      "sha256": "1093512a5ba12b7310691fdcf064e5057982989a23fb62001f3487659bac0401"
+      "url": "https://bucket.ai-space.me/store/packages/space-ops/0.2.2/space-ops-0.2.2.spaceapp",
+      "sha256": "7ee943697fd954d4b6ebad541dba72fb68ec87a15d16b80d3b1d29650cc2550a"
     },
     "sourcePackage": {
-      "url": "https://bucket.ai-space.me/store/packages/space-ops/0.2.1/space-ops-0.2.1-source.spaceapp",
-      "sha256": "b5c39c25915c9046389e939cb79fe97510609beb8415344eef16a6eb08378a16"
+      "url": "https://bucket.ai-space.me/store/packages/space-ops/0.2.2/space-ops-0.2.2-source.spaceapp",
+      "sha256": "16510ed3bc98b9858d193b489c0b045213e9e2c917a72a60bc0fa8ad6da04630"
     },
     "requires": {
       "spaceApi": 1,
