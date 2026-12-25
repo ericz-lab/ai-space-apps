@@ -35,15 +35,15 @@
         }
       ],
       "latest": {
-        "version": "0.2.5",
-        "tag": "v0.2.5",
+        "version": "0.2.6",
+        "tag": "v0.2.6",
         "package": {
-          "url": "https://bucket.ai-space.me/store/packages/ai-todo/0.2.5/ai-todo-0.2.5.spaceapp",
-          "sha256": "be918ec03e6cea2575afc49129b0dc6c05f326bc1b45e3649ad116ee84aefdb5"
+          "url": "https://bucket.ai-space.me/store/packages/ai-todo/0.2.6/ai-todo-0.2.6.spaceapp",
+          "sha256": "683489cf61c08df6105df4ef7ec4f468c0621cc5139eaa3eff3d52e761491edd"
         },
         "sourcePackage": {
-          "url": "https://bucket.ai-space.me/store/packages/ai-todo/0.2.5/ai-todo-0.2.5-source.spaceapp",
-          "sha256": "772270b36d00ff891f36e1e06c52e4f705f78857da78c590bed012deb1906312"
+          "url": "https://bucket.ai-space.me/store/packages/ai-todo/0.2.6/ai-todo-0.2.6-source.spaceapp",
+          "sha256": "5d767883d2827e82e4eb3b55543399e472a62d2bc18d4a56a5654e3482a73f14"
         },
         "requires": {
           "spaceApi": 1,
@@ -77,15 +77,15 @@
         }
       ],
       "latest": {
-        "version": "0.2.3",
-        "tag": "v0.2.3",
+        "version": "0.2.4",
+        "tag": "v0.2.4",
         "package": {
-          "url": "https://bucket.ai-space.me/store/packages/ai-usage/0.2.3/ai-usage-0.2.3.spaceapp",
-          "sha256": "5d171d287b7c1401e456bbb3485ccb0893992ecdf94e5ea3cb1ffd72fe41a767"
+          "url": "https://bucket.ai-space.me/store/packages/ai-usage/0.2.4/ai-usage-0.2.4.spaceapp",
+          "sha256": "37db9425ee623438e03e32d0a65de19d6755bc5a3b53a2350de3178323b601dc"
         },
         "sourcePackage": {
-          "url": "https://bucket.ai-space.me/store/packages/ai-usage/0.2.3/ai-usage-0.2.3-source.spaceapp",
-          "sha256": "d5c65b9c1e5f102a92a649a8815421c2afbc64b3c3e2fc9d0f9caa4f919fb95a"
+          "url": "https://bucket.ai-space.me/store/packages/ai-usage/0.2.4/ai-usage-0.2.4-source.spaceapp",
+          "sha256": "fa6bd4465330e2933d72187470f9989fb020224874095126ac205e0ac5603314"
         },
         "requires": {
           "spaceApi": 1,
@@ -159,15 +159,15 @@
         }
       ],
       "latest": {
-        "version": "0.2.2",
-        "tag": "v0.2.2",
+        "version": "0.2.3",
+        "tag": "v0.2.3",
         "package": {
-          "url": "https://bucket.ai-space.me/store/packages/space-ops/0.2.2/space-ops-0.2.2.spaceapp",
-          "sha256": "7ee943697fd954d4b6ebad541dba72fb68ec87a15d16b80d3b1d29650cc2550a"
+          "url": "https://bucket.ai-space.me/store/packages/space-ops/0.2.3/space-ops-0.2.3.spaceapp",
+          "sha256": "9fd148999be4ea06407a66f6f63a41bc5c765518a2dbd1f24824d1fea7fcdef9"
         },
         "sourcePackage": {
-          "url": "https://bucket.ai-space.me/store/packages/space-ops/0.2.2/space-ops-0.2.2-source.spaceapp",
-          "sha256": "16510ed3bc98b9858d193b489c0b045213e9e2c917a72a60bc0fa8ad6da04630"
+          "url": "https://bucket.ai-space.me/store/packages/space-ops/0.2.3/space-ops-0.2.3-source.spaceapp",
+          "sha256": "04cf0765469231319e995fbfbaffdb5d0bbdfabae6e4131da9f5e12bd73286e8"
         },
         "requires": {
           "spaceApi": 1,
@@ -205,15 +205,15 @@
         }
       ],
       "latest": {
-        "version": "0.2.3",
-        "tag": "v0.2.3",
+        "version": "0.2.4",
+        "tag": "v0.2.4",
         "package": {
-          "url": "https://bucket.ai-space.me/store/packages/task-shelf/0.2.3/task-shelf-0.2.3.spaceapp",
-          "sha256": "0c879ac8721b71cb00497de0965d8374876f3b743b09274c50f7dacb98efab47"
+          "url": "https://bucket.ai-space.me/store/packages/task-shelf/0.2.4/task-shelf-0.2.4.spaceapp",
+          "sha256": "ee0cb5058a02d07f874b4891c5da3ab2706fd2ff7f6f69b9fe8d1428d81ae2c5"
         },
         "sourcePackage": {
-          "url": "https://bucket.ai-space.me/store/packages/task-shelf/0.2.3/task-shelf-0.2.3-source.spaceapp",
-          "sha256": "bb3ba0022cc00efbced16a27315dc4d3970e27ee815607ece7dd3604e81ef68f"
+          "url": "https://bucket.ai-space.me/store/packages/task-shelf/0.2.4/task-shelf-0.2.4-source.spaceapp",
+          "sha256": "7d1b135c5dd12498c0df7fc5a13f32e4009d9813b4cdea94b9934fcf10598acb"
         },
         "requires": {
           "spaceApi": 1,
