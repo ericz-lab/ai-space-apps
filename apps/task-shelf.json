@@ -28,15 +28,15 @@
     }
   ],
   "latest": {
-    "version": "0.2.4",
-    "tag": "v0.2.4",
+    "version": "0.2.5",
+    "tag": "v0.2.5",
     "package": {
-      "url": "https://bucket.ai-space.me/store/packages/task-shelf/0.2.4/task-shelf-0.2.4.spaceapp",
-      "sha256": "ee0cb5058a02d07f874b4891c5da3ab2706fd2ff7f6f69b9fe8d1428d81ae2c5"
+      "url": "https://bucket.ai-space.me/store/packages/task-shelf/0.2.5/task-shelf-0.2.5.spaceapp",
+      "sha256": "87e7183c6901ef43a78cb41df031ee2289330aacf8e03673acba11cef019d6b2"
     },
     "sourcePackage": {
-      "url": "https://bucket.ai-space.me/store/packages/task-shelf/0.2.4/task-shelf-0.2.4-source.spaceapp",
-      "sha256": "7d1b135c5dd12498c0df7fc5a13f32e4009d9813b4cdea94b9934fcf10598acb"
+      "url": "https://bucket.ai-space.me/store/packages/task-shelf/0.2.5/task-shelf-0.2.5-source.spaceapp",
+      "sha256": "c65f4f5f40bdabab364ad347f1a659ac28638c1ffd48bfbc6b3209b47337352d"
     },
     "requires": {
       "spaceApi": 1,
